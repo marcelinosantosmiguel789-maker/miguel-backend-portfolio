@@ -39,4 +39,4 @@ A interface usa preto, azul elétrico, ciano e verde-lima para traduzir precisã
 ## Contato
 
 - [GitHub](https://github.com/marcelinosantosmiguel789-maker)
-- [LinkedIn](https://www.linkedin.com)
+- LinkedIn: adicione aqui sua URL pública quando quiser
